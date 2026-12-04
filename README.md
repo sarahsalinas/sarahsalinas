@@ -32,14 +32,14 @@ Thanks for stopping by my little corner of GitHub!
 
 I'm someone who enjoys both the creative and technical sides of web development. I like designing how something looks just as much as figuring out how to make it work.
 
-I also enjoy experimenting with different styles! Some of my projects are a little whimsical, some are inspired by games, and others are more focused on simplicity and usability.
+I also enjoy experimenting with different styles! Some of my projects are a little whimsical, some are inspired by my hobbies, and others are more focused on simplicity and usability.
 
 A few things about me:
 
 - ✧ I enjoy gaming, and it often inspires my creative projects.
 - ✧ I love giving websites their own little personalities.
 - ✧ I'm always trying to improve my coding skills.
-- ✧ I hope to find a career where I can keep creating, learning, and working with others.
+- ✧ I have a tuxedo cat named Neo (yes, from the Matrix)
 
 ---
 
@@ -65,7 +65,7 @@ A few things about me:
 
 A website I created for an independent music artist to showcase his music and identity.
 
-I took inspiration from old arcade games and CRT monitors to give the website a nostalgic, interactive feeling. I wanted visitors to feel like they were exploring something rather than simply scrolling through a page.
+I took inspiration from old arcade games and CRT monitors to give the website a nostalgic feeling. I wanted visitors to feel like they were exploring something rather than simply scrolling through a page.
 
 > **Built with:** HTML, CSS, JavaScript
 
@@ -73,7 +73,7 @@ I took inspiration from old arcade games and CRT monitors to give the website a 
 
 A fictional cafe inspired by Rosalina from Super Mario Galaxy and gaming cafes. ✩
 
-I wanted the website to feel welcoming and a little magical, so I included features like light and dark mode, an interactive menu, a guessing game, and a contact form.
+I wanted the website to feel welcoming, so I included features like light and dark mode, an interactive menu, a guessing game, and a contact form.
 
 > **Built with:** HTML, CSS, JavaScript
 
@@ -82,7 +82,7 @@ I wanted the website to feel welcoming and a little magical, so I included featu
 
 A fictional resort website inspired by the Swiss Alps.
 
-I used a dark navy and gold color palette to create a peaceful, starry atmosphere. This project focused more on organizing content, designing layouts, and creating a consistent visual experience.
+This project focused more on organizing content, designing layouts, and creating a consistent visual experience.
 
 > **Built with:** HTML, CSS
 
@@ -96,7 +96,7 @@ My senior project! ♡
 
 Stellr is a task management and focus website I'm creating to make staying organized feel a little less overwhelming.
 
-The idea came from wanting a simple, friendly space where people can keep track of their responsibilities without feeling like productivity has to be stressful.
+The idea came from wanting a simple space where people can keep track of their responsibilities without feeling like productivity has to be stressful.
 
 **Some features I'm working on:**
 
@@ -108,17 +108,14 @@ The idea came from wanting a simple, friendly space where people can keep track 
 
 **Built with:** HTML, CSS, JavaScript
 
-`status: work in progress... 82% done ♡`
+`status: work in progress... 100% done ♡`
 
 ---
 
 ## ✿ what's next?
 
-I'm getting closer to graduating, which is both exciting and a little nerve-racking!
 
-I'd love to find an opportunity where I can continue learning and growing as a developer. I'm interested in front-end, back-end, and full-stack development, especially in creative environments where people enjoy what they do.
-
-For now, I'm focusing on finishing my projects, improving my skills, and seeing where this journey takes me. ✧
+I'd love to find an opportunity where I can continue learning and growing as a developer, but for now, I'm focusing on finishing my projects, improving my skills, and seeing where this journey takes me. ✧
 
 ---
 
